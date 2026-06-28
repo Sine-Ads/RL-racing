@@ -1,0 +1,16 @@
+# Virtual environment — too large to push
+rl_env/
+
+# Trained model files — too large for GitHub
+models/
+
+# TensorBoard logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
