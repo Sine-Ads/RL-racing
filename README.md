@@ -120,7 +120,7 @@ The reward was changed to a moderate level which considerably improved the model
 
 ## Videos
 
-## Videos
+
 - **untrained_agent** — The untrained agent produced near-zero action outputs due to randomly initialised weights, causing the car to inch forward slowly with no steering  
   [Watch](videos/untrained_agent-step-0-to-step-500.mp4)
 
